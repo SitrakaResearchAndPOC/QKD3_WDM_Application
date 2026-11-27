@@ -1,0 +1,298 @@
+média;comparaison avec le média réel;clé (bits);critère;valeur
+texte;chiffré AES-GCM;512;corr_octets;-0.024623
+texte;chiffré AES-GCM;512;corr_bloc_256;-0.018044
+texte;chiffré AES-GCM;512;corr_bits;-0.00734156
+texte;déchiffré, bonne clé (reçu après la fibre);512;corr_octets;1
+texte;déchiffré, bonne clé (reçu après la fibre);512;corr_bloc_256;1
+texte;déchiffré, bonne clé (reçu après la fibre);512;corr_bits;1
+texte;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;corr_octets;0.0136635
+texte;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;corr_bloc_256;0.00245009
+texte;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;corr_bits;-0.00296812
+image;chiffré AES-GCM;512;MSE;9834.58
+image;chiffré AES-GCM;512;PSNR;8.20325
+image;chiffré AES-GCM;512;SSIM;0.00788856
+image;chiffré AES-GCM;512;corr;-0.00203031
+image;chiffré AES-GCM;512;NPCR;99.6084
+image;chiffré AES-GCM;512;UACI;31.8
+image;chiffré AES-GCM;512;entropie;7.99917
+image;chiffré AES-GCM;512;corr_voisins_h;0.00432376
+image;chiffré AES-GCM;512;corr_voisins_v;0.00455464
+image;chiffré AES-GCM;512;corr_voisins_d;0.000183512
+image;déchiffré, bonne clé (reçu après la fibre);512;MSE;0
+image;déchiffré, bonne clé (reçu après la fibre);512;PSNR;100
+image;déchiffré, bonne clé (reçu après la fibre);512;SSIM;1
+image;déchiffré, bonne clé (reçu après la fibre);512;corr;1
+image;déchiffré, bonne clé (reçu après la fibre);512;NPCR;0
+image;déchiffré, bonne clé (reçu après la fibre);512;UACI;0
+image;déchiffré, bonne clé (reçu après la fibre);512;entropie;7.60856
+image;déchiffré, bonne clé (reçu après la fibre);512;corr_voisins_h;0.977868
+image;déchiffré, bonne clé (reçu après la fibre);512;corr_voisins_v;0.974317
+image;déchiffré, bonne clé (reçu après la fibre);512;corr_voisins_d;0.958574
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;MSE;9817.98
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;PSNR;8.21058
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;SSIM;0.00785545
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;corr;0.000667725
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;NPCR;99.5895
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;UACI;31.7732
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;entropie;7.99908
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;corr_voisins_h;-0.00136227
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;corr_voisins_v;0.00717566
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;corr_voisins_d;-0.00261386
+audio;chiffré AES-GCM;512;SSIM_spectro;0.0574396
+audio;chiffré AES-GCM;512;corr;-0.000850708
+audio;chiffré AES-GCM;512;SNR;-7.40332
+audio;chiffré AES-GCM;512;SNR_seg;-7.70261
+audio;chiffré AES-GCM;512;STOI;0.197423
+audio;déchiffré, bonne clé (reçu après la fibre);512;SSIM_spectro;1
+audio;déchiffré, bonne clé (reçu après la fibre);512;corr;1
+audio;déchiffré, bonne clé (reçu après la fibre);512;SNR;100
+audio;déchiffré, bonne clé (reçu après la fibre);512;SNR_seg;35
+audio;déchiffré, bonne clé (reçu après la fibre);512;STOI;1
+audio;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;SSIM_spectro;0.0612133
+audio;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;corr;0.000244152
+audio;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;SNR;-7.37757
+audio;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;SNR_seg;-7.67033
+audio;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;STOI;0.186162
+video;chiffré AES-GCM;512;image_MSE;9455.15
+video;chiffré AES-GCM;512;image_PSNR;8.38653
+video;chiffré AES-GCM;512;image_SSIM;0.00942655
+video;chiffré AES-GCM;512;image_corr;-0.000274016
+video;chiffré AES-GCM;512;image_NPCR;99.6168
+video;chiffré AES-GCM;512;image_UACI;31.22
+video;chiffré AES-GCM;512;image_entropie;7.9997
+video;chiffré AES-GCM;512;image_corr_voisins_h;-0.000857327
+video;chiffré AES-GCM;512;image_corr_voisins_v;-0.00231417
+video;chiffré AES-GCM;512;image_corr_voisins_d;0.00294843
+video;chiffré AES-GCM;512;audio_SSIM_spectro;0.00418318
+video;chiffré AES-GCM;512;audio_corr;-0.00392569
+video;chiffré AES-GCM;512;audio_SNR;-13.6969
+video;chiffré AES-GCM;512;audio_SNR_seg;-9.72593
+video;chiffré AES-GCM;512;audio_STOI;0.35667
+video;déchiffré, bonne clé (reçu après la fibre);512;image_MSE;0
+video;déchiffré, bonne clé (reçu après la fibre);512;image_PSNR;100
+video;déchiffré, bonne clé (reçu après la fibre);512;image_SSIM;1
+video;déchiffré, bonne clé (reçu après la fibre);512;image_corr;1
+video;déchiffré, bonne clé (reçu après la fibre);512;image_NPCR;0
+video;déchiffré, bonne clé (reçu après la fibre);512;image_UACI;0
+video;déchiffré, bonne clé (reçu après la fibre);512;image_entropie;6.73857
+video;déchiffré, bonne clé (reçu après la fibre);512;image_corr_voisins_h;0.935432
+video;déchiffré, bonne clé (reçu après la fibre);512;image_corr_voisins_v;0.846354
+video;déchiffré, bonne clé (reçu après la fibre);512;image_corr_voisins_d;0.818093
+video;déchiffré, bonne clé (reçu après la fibre);512;audio_SSIM_spectro;1
+video;déchiffré, bonne clé (reçu après la fibre);512;audio_corr;1
+video;déchiffré, bonne clé (reçu après la fibre);512;audio_SNR;100
+video;déchiffré, bonne clé (reçu après la fibre);512;audio_SNR_seg;35
+video;déchiffré, bonne clé (reçu après la fibre);512;audio_STOI;1
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;image_MSE;9447.88
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;image_PSNR;8.39045
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;image_SSIM;0.00938894
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;image_corr;0.00205872
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;image_NPCR;99.5932
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;image_UACI;31.1929
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;image_entropie;7.99968
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;image_corr_voisins_h;-0.00102903
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;image_corr_voisins_v;-0.000912166
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;image_corr_voisins_d;0.00310202
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;audio_SSIM_spectro;0.00415796
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;audio_corr;-0.0105572
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;audio_SNR;-13.7194
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;audio_SNR_seg;-9.72045
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);512;audio_STOI;0.366279
+texte;chiffré AES-GCM;1024;corr_octets;0.00540049
+texte;chiffré AES-GCM;1024;corr_bloc_256;-0.137534
+texte;chiffré AES-GCM;1024;corr_bits;-0.00539124
+texte;déchiffré, bonne clé (reçu après la fibre);1024;corr_octets;1
+texte;déchiffré, bonne clé (reçu après la fibre);1024;corr_bloc_256;1
+texte;déchiffré, bonne clé (reçu après la fibre);1024;corr_bits;1
+texte;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;corr_octets;0.0190432
+texte;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;corr_bloc_256;0.0542446
+texte;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;corr_bits;0.00943522
+image;chiffré AES-GCM;1024;MSE;9832.12
+image;chiffré AES-GCM;1024;PSNR;8.20433
+image;chiffré AES-GCM;1024;SSIM;0.00804992
+image;chiffré AES-GCM;1024;corr;0.000642254
+image;chiffré AES-GCM;1024;NPCR;99.6175
+image;chiffré AES-GCM;1024;UACI;31.7594
+image;chiffré AES-GCM;1024;entropie;7.99911
+image;chiffré AES-GCM;1024;corr_voisins_h;0.00598215
+image;chiffré AES-GCM;1024;corr_voisins_v;0.00308571
+image;chiffré AES-GCM;1024;corr_voisins_d;-0.000563611
+image;déchiffré, bonne clé (reçu après la fibre);1024;MSE;0
+image;déchiffré, bonne clé (reçu après la fibre);1024;PSNR;100
+image;déchiffré, bonne clé (reçu après la fibre);1024;SSIM;1
+image;déchiffré, bonne clé (reçu après la fibre);1024;corr;1
+image;déchiffré, bonne clé (reçu après la fibre);1024;NPCR;0
+image;déchiffré, bonne clé (reçu après la fibre);1024;UACI;0
+image;déchiffré, bonne clé (reçu après la fibre);1024;entropie;7.60856
+image;déchiffré, bonne clé (reçu après la fibre);1024;corr_voisins_h;0.977868
+image;déchiffré, bonne clé (reçu après la fibre);1024;corr_voisins_v;0.974317
+image;déchiffré, bonne clé (reçu après la fibre);1024;corr_voisins_d;0.958574
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;MSE;9805.51
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;PSNR;8.2161
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;SSIM;0.00931923
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;corr;0.00347719
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;NPCR;99.6134
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;UACI;31.7566
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;entropie;7.99892
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;corr_voisins_h;0.000459244
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;corr_voisins_v;0.000299177
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;corr_voisins_d;0.00136153
+audio;chiffré AES-GCM;1024;SSIM_spectro;0.0606898
+audio;chiffré AES-GCM;1024;corr;-0.00129375
+audio;chiffré AES-GCM;1024;SNR;-7.44251
+audio;chiffré AES-GCM;1024;SNR_seg;-7.71167
+audio;chiffré AES-GCM;1024;STOI;0.153846
+audio;déchiffré, bonne clé (reçu après la fibre);1024;SSIM_spectro;1
+audio;déchiffré, bonne clé (reçu après la fibre);1024;corr;1
+audio;déchiffré, bonne clé (reçu après la fibre);1024;SNR;100
+audio;déchiffré, bonne clé (reçu après la fibre);1024;SNR_seg;35
+audio;déchiffré, bonne clé (reçu après la fibre);1024;STOI;1
+audio;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;SSIM_spectro;0.0646182
+audio;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;corr;-0.00131004
+audio;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;SNR;-7.3852
+audio;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;SNR_seg;-7.68233
+audio;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;STOI;0.178319
+video;chiffré AES-GCM;1024;image_MSE;9460.98
+video;chiffré AES-GCM;1024;image_PSNR;8.38418
+video;chiffré AES-GCM;1024;image_SSIM;0.00824842
+video;chiffré AES-GCM;1024;image_corr;0.000268333
+video;chiffré AES-GCM;1024;image_NPCR;99.6076
+video;chiffré AES-GCM;1024;image_UACI;31.2273
+video;chiffré AES-GCM;1024;image_entropie;7.99971
+video;chiffré AES-GCM;1024;image_corr_voisins_h;-0.000823758
+video;chiffré AES-GCM;1024;image_corr_voisins_v;-0.00147388
+video;chiffré AES-GCM;1024;image_corr_voisins_d;-0.00127905
+video;chiffré AES-GCM;1024;audio_SSIM_spectro;0.00502002
+video;chiffré AES-GCM;1024;audio_corr;-0.00131475
+video;chiffré AES-GCM;1024;audio_SNR;-13.7276
+video;chiffré AES-GCM;1024;audio_SNR_seg;-9.72612
+video;chiffré AES-GCM;1024;audio_STOI;0.36125
+video;déchiffré, bonne clé (reçu après la fibre);1024;image_MSE;0
+video;déchiffré, bonne clé (reçu après la fibre);1024;image_PSNR;100
+video;déchiffré, bonne clé (reçu après la fibre);1024;image_SSIM;1
+video;déchiffré, bonne clé (reçu après la fibre);1024;image_corr;1
+video;déchiffré, bonne clé (reçu après la fibre);1024;image_NPCR;0
+video;déchiffré, bonne clé (reçu après la fibre);1024;image_UACI;0
+video;déchiffré, bonne clé (reçu après la fibre);1024;image_entropie;6.73857
+video;déchiffré, bonne clé (reçu après la fibre);1024;image_corr_voisins_h;0.935432
+video;déchiffré, bonne clé (reçu après la fibre);1024;image_corr_voisins_v;0.846354
+video;déchiffré, bonne clé (reçu après la fibre);1024;image_corr_voisins_d;0.818093
+video;déchiffré, bonne clé (reçu après la fibre);1024;audio_SSIM_spectro;1
+video;déchiffré, bonne clé (reçu après la fibre);1024;audio_corr;1
+video;déchiffré, bonne clé (reçu après la fibre);1024;audio_SNR;100
+video;déchiffré, bonne clé (reçu après la fibre);1024;audio_SNR_seg;35
+video;déchiffré, bonne clé (reçu après la fibre);1024;audio_STOI;1
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;image_MSE;9452.24
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;image_PSNR;8.38856
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;image_SSIM;0.00978458
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;image_corr;0.00144201
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;image_NPCR;99.6134
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;image_UACI;31.1962
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;image_entropie;7.99972
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;image_corr_voisins_h;0.00142643
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;image_corr_voisins_v;0.00170583
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;image_corr_voisins_d;0.00119889
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;audio_SSIM_spectro;0.00560416
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;audio_corr;0.00102694
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;audio_SNR;-13.7398
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;audio_SNR_seg;-9.70738
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);1024;audio_STOI;0.360298
+texte;chiffré AES-GCM;2048;corr_octets;0.0160754
+texte;chiffré AES-GCM;2048;corr_bloc_256;0.0241223
+texte;chiffré AES-GCM;2048;corr_bits;-0.00763873
+texte;déchiffré, bonne clé (reçu après la fibre);2048;corr_octets;1
+texte;déchiffré, bonne clé (reçu après la fibre);2048;corr_bloc_256;1
+texte;déchiffré, bonne clé (reçu après la fibre);2048;corr_bits;1
+texte;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;corr_octets;0.0180892
+texte;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;corr_bloc_256;0.0736454
+texte;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;corr_bits;0.000877942
+image;chiffré AES-GCM;2048;MSE;9811.81
+image;chiffré AES-GCM;2048;PSNR;8.21331
+image;chiffré AES-GCM;2048;SSIM;0.00861489
+image;chiffré AES-GCM;2048;corr;0.00122801
+image;chiffré AES-GCM;2048;NPCR;99.5809
+image;chiffré AES-GCM;2048;UACI;31.7699
+image;chiffré AES-GCM;2048;entropie;7.99916
+image;chiffré AES-GCM;2048;corr_voisins_h;-0.0059509
+image;chiffré AES-GCM;2048;corr_voisins_v;0.000806368
+image;chiffré AES-GCM;2048;corr_voisins_d;0.000652843
+image;déchiffré, bonne clé (reçu après la fibre);2048;MSE;0
+image;déchiffré, bonne clé (reçu après la fibre);2048;PSNR;100
+image;déchiffré, bonne clé (reçu après la fibre);2048;SSIM;1
+image;déchiffré, bonne clé (reçu après la fibre);2048;corr;1
+image;déchiffré, bonne clé (reçu après la fibre);2048;NPCR;0
+image;déchiffré, bonne clé (reçu après la fibre);2048;UACI;0
+image;déchiffré, bonne clé (reçu après la fibre);2048;entropie;7.60856
+image;déchiffré, bonne clé (reçu après la fibre);2048;corr_voisins_h;0.977868
+image;déchiffré, bonne clé (reçu après la fibre);2048;corr_voisins_v;0.974317
+image;déchiffré, bonne clé (reçu après la fibre);2048;corr_voisins_d;0.958574
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;MSE;9840.22
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;PSNR;8.20076
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;SSIM;0.00936305
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;corr;0.00106904
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;NPCR;99.5931
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;UACI;31.7828
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;entropie;7.99908
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;corr_voisins_h;0.00467579
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;corr_voisins_v;-0.00631611
+image;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;corr_voisins_d;-0.00490383
+audio;chiffré AES-GCM;2048;SSIM_spectro;0.060857
+audio;chiffré AES-GCM;2048;corr;0.00297202
+audio;chiffré AES-GCM;2048;SNR;-7.37167
+audio;chiffré AES-GCM;2048;SNR_seg;-7.66908
+audio;chiffré AES-GCM;2048;STOI;0.18996
+audio;déchiffré, bonne clé (reçu après la fibre);2048;SSIM_spectro;1
+audio;déchiffré, bonne clé (reçu après la fibre);2048;corr;1
+audio;déchiffré, bonne clé (reçu après la fibre);2048;SNR;100
+audio;déchiffré, bonne clé (reçu après la fibre);2048;SNR_seg;35
+audio;déchiffré, bonne clé (reçu après la fibre);2048;STOI;1
+audio;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;SSIM_spectro;0.0579059
+audio;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;corr;-0.00262455
+audio;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;SNR;-7.41035
+audio;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;SNR_seg;-7.69877
+audio;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;STOI;0.183727
+video;chiffré AES-GCM;2048;image_MSE;9460.69
+video;chiffré AES-GCM;2048;image_PSNR;8.38429
+video;chiffré AES-GCM;2048;image_SSIM;0.00865344
+video;chiffré AES-GCM;2048;image_corr;0.000940151
+video;chiffré AES-GCM;2048;image_NPCR;99.6069
+video;chiffré AES-GCM;2048;image_UACI;31.2315
+video;chiffré AES-GCM;2048;image_entropie;7.99969
+video;chiffré AES-GCM;2048;image_corr_voisins_h;-0.000302091
+video;chiffré AES-GCM;2048;image_corr_voisins_v;-0.0014087
+video;chiffré AES-GCM;2048;image_corr_voisins_d;-0.00455716
+video;chiffré AES-GCM;2048;audio_SSIM_spectro;0.00673949
+video;chiffré AES-GCM;2048;audio_corr;0.00143666
+video;chiffré AES-GCM;2048;audio_SNR;-13.7022
+video;chiffré AES-GCM;2048;audio_SNR_seg;-9.70993
+video;chiffré AES-GCM;2048;audio_STOI;0.359875
+video;déchiffré, bonne clé (reçu après la fibre);2048;image_MSE;0
+video;déchiffré, bonne clé (reçu après la fibre);2048;image_PSNR;100
+video;déchiffré, bonne clé (reçu après la fibre);2048;image_SSIM;1
+video;déchiffré, bonne clé (reçu après la fibre);2048;image_corr;1
+video;déchiffré, bonne clé (reçu après la fibre);2048;image_NPCR;0
+video;déchiffré, bonne clé (reçu après la fibre);2048;image_UACI;0
+video;déchiffré, bonne clé (reçu après la fibre);2048;image_entropie;6.73857
+video;déchiffré, bonne clé (reçu après la fibre);2048;image_corr_voisins_h;0.935432
+video;déchiffré, bonne clé (reçu après la fibre);2048;image_corr_voisins_v;0.846354
+video;déchiffré, bonne clé (reçu après la fibre);2048;image_corr_voisins_d;0.818093
+video;déchiffré, bonne clé (reçu après la fibre);2048;audio_SSIM_spectro;1
+video;déchiffré, bonne clé (reçu après la fibre);2048;audio_corr;1
+video;déchiffré, bonne clé (reçu après la fibre);2048;audio_SNR;100
+video;déchiffré, bonne clé (reçu après la fibre);2048;audio_SNR_seg;35
+video;déchiffré, bonne clé (reçu après la fibre);2048;audio_STOI;1
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;image_MSE;9463.78
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;image_PSNR;8.38289
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;image_SSIM;0.00908301
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;image_corr;0.00014789
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;image_NPCR;99.624
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;image_UACI;31.2304
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;image_entropie;7.99967
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;image_corr_voisins_h;-0.0012198
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;image_corr_voisins_v;0.0009674
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;image_corr_voisins_d;-0.000595074
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;audio_SSIM_spectro;0.00534864
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;audio_corr;0.00518219
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;audio_SNR;-13.7027
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;audio_SNR_seg;-9.71703
+video;déchiffré, bit 1 de la clé inversé (rejeté par GCM);2048;audio_STOI;0.36758

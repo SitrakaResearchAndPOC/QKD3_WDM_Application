@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+# modèles entraînés : jamais sur GitHub
+*.pt
+*.pth
+# brouillons Word
+~$*
+~WRL*.tmp
+# manuscrit soumis et rapports de relecture : à ne pas publier avant l'acceptation
+ARTICLE_FINALE/

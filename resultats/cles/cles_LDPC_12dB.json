@@ -1,0 +1,47 @@
+{
+ "key_shared_512": {
+  "code": "LDPC irrégulier",
+  "cible": 512,
+  "perte_db": 12.0,
+  "qber_canal": 0.030012414668742212,
+  "n_tamise": 8625,
+  "fraction_sacrifiee": 0.33,
+  "k_sacrifies": 2846,
+  "qber_estime": 0.03443429374560787,
+  "fuite_ec": 1391,
+  "longueur_max": 831,
+  "essais": 1,
+  "cle_alice_hex": "f3a8ca926a7bac8b685593691bf886880545d8467444adfc5da192a4d72decb5fa23820d6004bbdc0fc0bfb8ece9f3bd4354161aec377ed7d72a7b2bf3f6bbf2",
+  "cle_bob_hex": "f3a8ca926a7bac8b685593691bf886880545d8467444adfc5da192a4d72decb5fa23820d6004bbdc0fc0bfb8ece9f3bd4354161aec377ed7d72a7b2bf3f6bbf2"
+ },
+ "key_shared_1024": {
+  "code": "LDPC irrégulier",
+  "cible": 1024,
+  "perte_db": 12.0,
+  "qber_canal": 0.030012414668742212,
+  "n_tamise": 11301,
+  "fraction_sacrifiee": 0.35000000000000003,
+  "k_sacrifies": 3955,
+  "qber_estime": 0.023514538558786345,
+  "fuite_ec": 1990,
+  "longueur_max": 1379,
+  "essais": 1,
+  "cle_alice_hex": "c3c7d553015dafe2e6a7f058adf2f357e7fac4fc960d910d282567afaf82e9bb1aa1e2aa3b2d6abe009babe60e8e6c5bb5db85668b21eedd864a598369ec3b077836065b5c9e6946e6729b1bf3e48ccd27cbee4a272891d28cae0d9668a6d4b71225dc0d5c7094a5bdecda5b4018769f7aae333e8855e0bc06a381ba91b314b5",
+  "cle_bob_hex": "c3c7d553015dafe2e6a7f058adf2f357e7fac4fc960d910d282567afaf82e9bb1aa1e2aa3b2d6abe009babe60e8e6c5bb5db85668b21eedd864a598369ec3b077836065b5c9e6946e6729b1bf3e48ccd27cbee4a272891d28cae0d9668a6d4b71225dc0d5c7094a5bdecda5b4018769f7aae333e8855e0bc06a381ba91b314b5"
+ },
+ "key_shared_2048": {
+  "code": "LDPC irrégulier",
+  "cible": 2048,
+  "perte_db": 12.0,
+  "qber_canal": 0.030012414668742212,
+  "n_tamise": 16430,
+  "fraction_sacrifiee": 0.25000000000000006,
+  "k_sacrifies": 4108,
+  "qber_estime": 0.02872444011684518,
+  "fuite_ec": 2933,
+  "longueur_max": 2878,
+  "essais": 1,
+  "cle_alice_hex": "a8f2d8d015cbc0cb6964743beae5e5f88a34969e4f71758d900dc9d372480fbfbe115194571be2da1c3344954c57fa1d712a5714884e18e68c6533f82b3908769962b24ec19cfd8a3ec410d7387630c452f0fe825221dce8228b4ad78e2c288cd6c0608fc66e66d82a2ac74dfe165b16b165fda558348c9db5373760789ee3a0ec093410d45b1c099c1fb5f344b05b6f79b49bfad1d9ad1cfbeaa9f4317b844ab18b61965e3531fb7cdb529f8b459e45200467c30eabbf2c7b09cbdcacbffb3dbc7e7838f882e4db26bd47ed60531fc94c2765e21ca2992bccb822f8cfa736ffe7746b4e1ee6224f185b32aa92833c722af10ac844bf39ac5ddc3f2c90919afa",
+  "cle_bob_hex": "a8f2d8d015cbc0cb6964743beae5e5f88a34969e4f71758d900dc9d372480fbfbe115194571be2da1c3344954c57fa1d712a5714884e18e68c6533f82b3908769962b24ec19cfd8a3ec410d7387630c452f0fe825221dce8228b4ad78e2c288cd6c0608fc66e66d82a2ac74dfe165b16b165fda558348c9db5373760789ee3a0ec093410d45b1c099c1fb5f344b05b6f79b49bfad1d9ad1cfbeaa9f4317b844ab18b61965e3531fb7cdb529f8b459e45200467c30eabbf2c7b09cbdcacbffb3dbc7e7838f882e4db26bd47ed60531fc94c2765e21ca2992bccb822f8cfa736ffe7746b4e1ee6224f185b32aa92833c722af10ac844bf39ac5ddc3f2c90919afa"
+ }
+}
