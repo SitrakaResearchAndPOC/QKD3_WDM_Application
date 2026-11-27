@@ -10,3 +10,6 @@ __pycache__/
 ~WRL*.tmp
 # manuscrit soumis et rapports de relecture : à ne pas publier avant l'acceptation
 ARTICLE_FINALE/
+*.egg-info/
+build/
+.ruff_cache/

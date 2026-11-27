@@ -1,12 +1,12 @@
-"""AES modifié (GCM) : identique à l'AES / AES-GCM standard pour les clés normalisées, réversible, authentifié et à
-effet d'avalanche pour les clés longues (512, 1024, 2048 bits)."""
+"""AES modifié (GCM) : identique à l'AES / AES-GCM standard pour les clés normalisées ; pour les clés longues (512,
+1024, 2048 bits) : réversible, authentifié et à effet d'avalanche."""
 import os
 
 import numpy as np
 import pytest
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-import aes_long as al
+from qkd_wdm.chiffrement import aes_long as al
 
 
 def test_vecteur_fips197_aes256():
@@ -14,7 +14,7 @@ def test_vecteur_fips197_aes256():
     cle = bytes(range(32))
     clair = bytes.fromhex("00112233445566778899aabbccddeeff")
     attendu = "8ea2b7ca516745bfeafc49904b496089"
-    assert al.AESLong(cle, 128).chiffrer_blocs(np.frombuffer(clair, np.uint8)[None]).tobytes().hex() == attendu
+    assert al.AESLong(cle).chiffrer_blocs(np.frombuffer(clair, np.uint8)[None]).tobytes().hex() == attendu
 
 
 @pytest.mark.parametrize("octets", [16, 24, 32])
@@ -52,13 +52,25 @@ def test_nombre_de_tours_et_tous_les_bits_utilises(cle_bits):
         assert 0.35 < diff < 0.65                    # avalanche : ≈ 50 % des bits changent
 
 
-@pytest.mark.parametrize("bloc_bits", [128, 256])
+def _chiffrer_octet_par_octet(c: al.AESLong, blocs: np.ndarray) -> np.ndarray:
+    """Référence lisible des tours (SubBytes, ShiftRows, MixColumns, AddRoundKey), sans tables T."""
+    m2, m3 = (np.array([al._mul(a, k) for a in range(256)], np.uint8) for k in (2, 3))
+    e = np.ascontiguousarray(blocs.reshape(-1, al.NB, 4).transpose(0, 2, 1)) ^ c.rk[0]
+    for t in range(1, c.nr + 1):
+        e = np.take_along_axis(al.SBOX[e], np.broadcast_to(al.SHIFT_ROWS, e.shape), axis=2)
+        if t < c.nr:
+            a0, a1, a2, a3 = e[:, 0], e[:, 1], e[:, 2], e[:, 3]
+            e = np.stack([m2[a0] ^ m3[a1] ^ a2 ^ a3, a0 ^ m2[a1] ^ m3[a2] ^ a3,
+                          a0 ^ a1 ^ m2[a2] ^ m3[a3], m3[a0] ^ a1 ^ a2 ^ m2[a3]], axis=1)
+        e ^= c.rk[t]
+    return np.ascontiguousarray(e.transpose(0, 2, 1)).reshape(e.shape[0], -1)
+
+
 @pytest.mark.parametrize("cle_bits", [128, 256, 512, 1024, 2048])
-def test_tables_T_identiques_aux_tours_octet_par_octet(bloc_bits, cle_bits):
-    c = al.AESLong(os.urandom(cle_bits // 8), bloc_bits)
-    x = np.frombuffer(os.urandom(50 * c.taille_bloc), np.uint8).reshape(50, -1)
-    assert np.array_equal(c.chiffrer_blocs(x), c.chiffrer_blocs_reference(x))
-    assert np.array_equal(c.dechiffrer_blocs(x), c.dechiffrer_blocs_reference(x))
+def test_tables_T_identiques_aux_tours_octet_par_octet(cle_bits):
+    c = al.AESLong(os.urandom(cle_bits // 8))
+    x = np.frombuffer(os.urandom(50 * al.TAILLE_BLOC), np.uint8).reshape(50, -1)
+    assert np.array_equal(c.chiffrer_blocs(x), _chiffrer_octet_par_octet(c, x))
 
 
 @pytest.mark.parametrize("octets", [16, 24, 32])

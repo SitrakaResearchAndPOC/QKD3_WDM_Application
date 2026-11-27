@@ -10,50 +10,53 @@ avec le média d'origine.
 
 ## Organisation
 
-| Dossier / fichier | Contenu |
-|---|---|
-| `src/aes_long.py` | AES (Rijndael) généralisé aux clés de 512 à 2048 bits, Nr = max(Nb, Nk) + 6 tours ; mode GCM (NIST SP 800-38D) |
-| `src/cles_qkd.py` | Échange des clés partagées (BB84 en clé finie, Tomamichel et al. 2012) |
-| `src/canal_quantique.py` | Canal quantique variable de 60 km : modèle analytique et simulation avec QKDY (`qkdpy.QuantumChannel`) |
-| `src/canal_wdm.py` | Liaison WDM cohérente (OptiCommPy) : émetteur, SSFM, récepteur et DSP, LDPC DVB-S2 |
-| `src/fibre.py` | SNR de la liaison en fonction de la puissance et de la distance (SSFM) et modèle GN |
-| `src/medias.py`, `src/similarite.py`, `src/experiences.py` | Médias de test, critères de similarité, chiffrement et clé dont un bit est inversé |
-| `src/multimedia.py` | Calcul complet de la partie multimédia |
-| `src/figures_article.py`, `src/tableaux_article.py` | Figures 2 à 15 et tableaux 1 et 2 de l'article |
-| `tests/` | Tests (AES et AES-GCM identiques à `cryptography` pour les clés normalisées, médias, critères) |
-| `donnees_entree/` | Photo de test : *Allée des Baobabs near Morondava, Madagascar*, Frank Vassen, Wikimedia Commons, CC BY 2.0 |
-| `ldpc_alist/` | Matrices de parité LDPC DVB-S2 |
-| `resultats/` | Données de l'article, figures (`figures/`) et tableaux (`tableaux_article.md`) |
-
-La figure 1 (schéma bloc) est un dessin : `resultats/figures/figure_01_block_diagram.png`.
+```
+pyproject.toml, requirements.txt   installation (paquet qkd_wdm et dépendances)
+src/qkd_wdm/                       bibliothèque
+  chemins.py                       tous les chemins du projet
+  qkd/                             canal_quantique.py (canal de 60 km, QKDY), echange_cles.py (BB84 en clé finie)
+  chiffrement/                     aes_long.py (Rijndael à bloc de 128 bits et clé de 128 à 2048 bits, mode GCM)
+  optique/                         canal_wdm.py (liaison WDM cohérente, OptiCommPy), fibre.py (SNR : SSFM, modèle GN)
+  multimedia/                      medias.py, similarite.py, experiences.py, chaine.py (calcul multimédia complet)
+  article/                         figures.py (figures 2 à 15), tableaux.py (tableaux de l'article)
+scripts/                           programmes, un par étape (voir ci-dessous)
+tests/                             AES et AES-GCM identiques à `cryptography` pour les clés normalisées, médias, critères
+donnees/
+  entree/                          photo de test : Allée des Baobabs near Morondava, Frank Vassen, Wikimedia Commons, CC BY 2.0
+  ldpc_dvbs2/                      matrice de parité LDPC DVB-S2 de taux 4/5
+resultats/
+  donnees/                         cles, canal_quantique, fibre, multimedia : données de l'article
+  figures/                         figures 1 à 15 (la figure 1, schéma bloc, est un dessin)
+  tableaux_article.md              tableaux 1 et 2, bilan de la liaison WDM, rejet GCM des clés dont un bit est inversé
+```
 
 ## Installation
 
 ```bash
 python -m venv .venv
 .venv/Scripts/python -m pip install -r requirements.txt      # Linux / macOS : .venv/bin/python
+.venv/Scripts/python -m pip install -e .
 .venv/Scripts/python -m pytest -q
 ```
 
-## Reproduire les résultats
+## Programmes
 
-```bash
-.venv/Scripts/python src/figures_article.py     # figures 2 à 15, à partir des données de resultats/ (1 min)
-.venv/Scripts/python src/tableaux_article.py    # tableaux 1 et 2
-```
+| Programme | Produit | Durée |
+|---|---|---|
+| `scripts/simuler_canal_quantique.py` | `resultats/donnees/canal_quantique/` (figures 2 et 3) | ≈ 15 min |
+| `scripts/simuler_fibre.py` | points SSFM manquants de `resultats/donnees/fibre/` (figure 5) | ≈ 3 min par point |
+| `scripts/simuler_multimedia.py` | `resultats/donnees/multimedia/` (figures 6 à 15, tableau 2) | ≈ 35 min |
+| `scripts/tracer_figures.py` | `resultats/figures/` (figures 2 à 15) | ≈ 1 min |
+| `scripts/ecrire_tableaux.py` | `resultats/tableaux_article.md` | quelques secondes |
 
-Pour refaire les calculs eux-mêmes (les données de `resultats/` sont alors remplacées) :
+Les données de l'article sont fournies : `tracer_figures.py` et `ecrire_tableaux.py` suffisent pour retrouver les
+figures et les tableaux. Les trois programmes `simuler_*` refont les calculs et remplacent ces données.
 
-```bash
-.venv/Scripts/python src/canal_quantique.py     # figures 2 et 3 : 500 fenêtres × 10⁶ impulsions
-.venv/Scripts/python src/fibre.py               # figure 5 : points SSFM manquants (≈ 3 min par point)
-.venv/Scripts/python src/multimedia.py          # figures 6 à 15 et tableau 2 (≈ 35 min)
-```
-
-`multimedia.py` relit les clés de `resultats/cles/`. Pour échanger de nouvelles clés (`--nouvelles-cles`), le
-projet d'analyse de clé finie `qkdy_src_skr_version2` est nécessaire (variable d'environnement `QKD_CLE_FINIE_SRC`).
-Le décodage LDPC d'OptiCommPy demande environ 7 Go de mémoire libre ; à 32 dB de SNR, la liaison ne produit aucune
-erreur avant décodage, si bien que `--fec aucune` donne les mêmes médias reçus.
+`simuler_multimedia.py` relit les clés de `resultats/donnees/cles/`. Ses options :
+- `--nouvelles-cles` : refaire l'échange de clés BB84, qui demande le projet d'analyse de clé finie
+  `qkdy_src_skr_version2` (variable d'environnement `QKD_CLE_FINIE_SRC`) ;
+- `--fec aucune` : sans codage LDPC. Le décodage LDPC d'OptiCommPy demande environ 7 Go de mémoire libre ; à 32 dB
+  de SNR, la liaison ne produit aucune erreur avant décodage, si bien que les médias reçus sont les mêmes.
 
 ## Limites
 

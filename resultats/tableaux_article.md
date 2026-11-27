@@ -25,3 +25,36 @@
 | Audio: segmental SNR (dB) | -7.67 | 35 | -7.70 |
 | Video: frame SSIM | 0.0087 | 1 | 0.0091 |
 | Video: NPCR (%) | 99.61 | 0 | 99.62 |
+
+## Transmission of the 12 ciphertexts over the 60 km WDM link
+
+SNR 31.99 dB, BER before LDPC 0.00e+00, after LDPC 0.00e+00, uncorrected LDPC codewords: 0.
+
+| Medium | Key (bits) | Erroneous ciphertext bits | GCM tag |
+|---|---|---|---|
+| text | 512 | 0 | valid |
+| image | 512 | 0 | valid |
+| audio | 512 | 0 | valid |
+| video | 512 | 0 | valid |
+| text | 1024 | 0 | valid |
+| image | 1024 | 0 | valid |
+| audio | 1024 | 0 | valid |
+| video | 1024 | 0 | valid |
+| text | 2048 | 0 | valid |
+| image | 2048 | 0 | valid |
+| audio | 2048 | 0 | valid |
+| video | 2048 | 0 | valid |
+
+## Keys with one flipped bit: GCM tag check
+
+| Medium | Key (bits) | Keys tested | Rejected by GCM |
+|---|---|---|---|
+| text | 512 | 512 | 100.00 % |
+| text | 1024 | 1024 | 100.00 % |
+| text | 2048 | 2048 | 100.00 % |
+| image | 512 | 512 | 100.00 % |
+| image | 1024 | 1024 | 100.00 % |
+| image | 2048 | 2048 | 100.00 % |
+| audio | 512 | 512 | 100.00 % |
+| audio | 1024 | 1024 | 100.00 % |
+| audio | 2048 | 2048 | 100.00 % |
